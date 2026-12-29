@@ -1,7 +1,9 @@
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { css, Global } from "@emotion/react";
-import { App } from "./App";
-import React from "react";
 import ReactDOM from "react-dom/client";
+
+import { App } from "./App";
+import { ThreeJsApp } from "./ThreeJsApp";
 
 ReactDOM.createRoot(document.getElementById("root") as Element).render(
   <>
@@ -19,6 +21,12 @@ ReactDOM.createRoot(document.getElementById("root") as Element).render(
         }
       `}
     />
-    <App />
+    <BrowserRouter>
+      <Routes>
+        <Route path="/threejs" element={<ThreeJsApp />} />
+        <Route path="/" element={<App />} />
+        <Route path="*" element={<App />} />
+      </Routes>
+    </BrowserRouter>
   </>
 );

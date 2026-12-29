@@ -10,5 +10,5 @@
     "noEmit": true,
     "types": ["vitest/globals"]
   },
-  "include": ["vite.config.ts", "server", "common", "scripts"]
+  "include": ["vite.config.ts", "setupVitest.ts", "server", "common", "scripts"]
 }
